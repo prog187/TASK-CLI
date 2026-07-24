@@ -1,0 +1,8 @@
+name: task_management
+description: gestionnaire de tache 
+environment:
+  sdk: '^3.11.0'
+dependencies:
+  test: ^1.31.2
+dev_dependencies:
+  lints: ^6.1.0

@@ -1,0 +1,16 @@
+include: package:lints/recommended.yaml
+
+analyzer:
+  language:
+    strict-casts: true
+    strict-inference: true
+
+linter:
+  rules:
+    - prefer_const_constructors
+    - prefer_final_locals
+    - unnecessary_this
+    - always_declare_return_types
+    - prefer_single_quotes
+    # avoid_print est volontairement omis : c'est une app CLI, print() est
+    # le mécanisme de sortie normal, pas un oubli de debug.

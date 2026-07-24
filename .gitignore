@@ -1,0 +1,11 @@
+# Fichiers générés par Dart
+.dart_tool/
+build/
+.packages
+
+# Fichiers IDE
+.idea/
+.vscode/
+
+# Fichiers de données
+data/
